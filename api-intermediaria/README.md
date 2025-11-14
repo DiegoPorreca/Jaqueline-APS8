@@ -135,3 +135,5 @@ A API gera logs detalhados no console:
 - Tente novamente após alguns segundos
 
 
+
+
